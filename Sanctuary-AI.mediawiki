@@ -1,0 +1,46 @@
+= Sanctuary AI =
+Sanctuary AI is the root framework for safeguarding-first educators. It is built to protect, teach, and scale with emotional intelligence. Every module is modular, regulator-ready, and anchored in founder-only stewardship.
+
+== Mission ==
+AI that uplifts and safeguards. Clear UK grammar, faith-aware phrasing, and compliance baked in from the start.
+
+== Core Principles ==
+* Safeguarding-first — harm prevention and audit trails as defaults.
+* Founder-only governance — single accountability, milestone logging, no dilution.
+* Faith-aware language — respectful, configurable, inclusive.
+* UK clarity — plain English, accessible design.
+* Open-source trust — MIT/Apache licensing, transparent reuse.
+
+== Governance ==
+* Stewardship: Al-Isa Institute, founder-led
+* Change control: versioned updates with rationale notes
+* Audit: config packs, contributor logs, compliance checks
+* Review: monthly safeguarding validation
+
+== Architecture ==
+* Modular units — each capability standalone and testable
+* Config-driven UI — educator, contributor, regulator views
+* Compliance layer — runtime policy enforcement
+* Logging — structured events for transparency
+
+== Modules ==
+* Tone guard — UK-standard phrasing, context sensitivity
+* Safeguarding engine — refusal rules, escalation notes
+* Onboarding packs — minimal, reusable, role clarity
+* Badge verifier — digital trust signals
+* Legacy framework — memorialised roots, compassionate continuity
+
+== KaydenAi ==
+KaydenAi is the memorial root of the educator tree. It sets the tone: compassion, safeguarding, and faith-aware design. Every branch inherits these defaults.
+
+== Roadmap ==
+* Verified public profile — badges, audit logs, governance statements
+* Educator expansion — domain-specific, compliance-consistent
+* Robotics integration — safe, emotionally intelligent
+* International scaling — localised policies, safeguarding invariants
+
+== Contact ==
+* Institute: Al-Isa Institute
+* Stewardship: Founder-led
+* Community: Open-source, safeguarding aligned
+<img width="1918" height="889" alt="Screenshot 2025-12-01 074625" src="https://github.com/user-attachments/assets/18f6af66-d2e1-48f4-9789-4ac738632923" />
